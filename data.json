@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T01:48:37",
+ "generated_at": "2026-12-03T06:44:43",
  "timezone": "Europe/Madrid",
  "calendar_count": 91,
  "successful_calendars": 71,
- "event_count": 3041,
- "duplicate_events_skipped": 1600,
+ "event_count": 3024,
+ "duplicate_events_skipped": 1584,
  "room_calendars": {
   "Aula 2.1": "c_8215f375fc0a944d31f42dc3231170b3cf879554c2ddd2e77b06a78974fced0f@group.calendar.google.com",
   "Aula 2.2": "c_c9a41a2e44e97156defe4dc92b01bef3b43f3886fa232ae116ad84d0e718eb5f@group.calendar.google.com",
@@ -37,141 +37,6 @@
  },
  "events": [
   {
-   "subject": "AM_B",
-   "room": "2.1",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "AM_B [2.1]"
-  },
-  {
-   "subject": "ENX_3",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "ENX_3 [L30A]"
-  },
-  {
-   "subject": "ININ_1",
-   "room": "L31B",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "ININ_1 [L31B]"
-  },
-  {
-   "subject": "WSEM_2",
-   "room": "L37",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "WSEM_2 [L37]"
-  },
-  {
-   "subject": "CDA_2",
-   "room": "SO2",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "CDA_2 [SO2]"
-  },
-  {
-   "subject": "EST_4",
-   "room": "SO3",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "EST_4 [SO3]"
-  },
-  {
-   "subject": "AEDII_2",
-   "room": "SO6",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "AEDII_2 [SO6]"
-  },
-  {
-   "subject": "IU_4",
-   "room": "SO8",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "08:30",
-   "end": "10:30",
-   "raw": "IU_4 [SO8]"
-  },
-  {
-   "subject": "ACII_B",
-   "room": "2.2",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "ACII_B [2.2]"
-  },
-  {
-   "subject": "BDII_B",
-   "room": "2.3",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "BDII_B [2.3]"
-  },
-  {
-   "subject": "SD_2",
-   "room": "2.4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "SD_2 [2.4/Elect]"
-  },
-  {
-   "subject": "TSW_A",
-   "room": "3.1",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "TSW_A [3.1]"
-  },
-  {
-   "subject": "APAUI_A",
-   "room": "3.2",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "APAUI_A [3.2]"
-  },
-  {
-   "subject": "AL_2",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "08:45",
-   "end": "10:30",
-   "raw": "AL_2 [L31A]"
-  },
-  {
-   "subject": "Reserva Ma Encarnación González Rufino",
-   "room": "Sala de Xuntas",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "09:30",
-   "end": "11:00",
-   "raw": "Reserva Ma Encarnación González Rufino"
-  },
-  {
    "subject": "EX. QUÍMICA",
    "room": "Salón de Actos",
    "group": "Ocupación Aulas",
@@ -179,474 +44,6 @@
    "start": "10:00",
    "end": "13:00",
    "raw": "EX. QUÍMICA"
-  },
-  {
-   "subject": "RCII_6",
-   "room": "Automática",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "RCII_6 [AUTOM]"
-  },
-  {
-   "subject": "APAUI_2",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "APAUI_2 [L31A]"
-  },
-  {
-   "subject": "TPMD_3",
-   "room": "L37",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "TPMD_3 [L37]"
-  },
-  {
-   "subject": "RED_1",
-   "room": "L38",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "RED_1 [L38]"
-  },
-  {
-   "subject": "BDII_7",
-   "room": "SO1",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "BDII_7 [SO1]"
-  },
-  {
-   "subject": "EST_5",
-   "room": "SO3",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "EST_5 [SO3]"
-  },
-  {
-   "subject": "PROI_6",
-   "room": "SO4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "PROI_6 [SO4]"
-  },
-  {
-   "subject": "PROI_8",
-   "room": "SO5",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "PROI_8 [SO5]"
-  },
-  {
-   "subject": "AEDII_8",
-   "room": "SO6",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "AEDII_8 [SO6]"
-  },
-  {
-   "subject": "ISI_7",
-   "room": "SO7",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "ISI_7 [SO7]"
-  },
-  {
-   "subject": "IU_3",
-   "room": "SO8",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "IU_3 [SO8]"
-  },
-  {
-   "subject": "ABP_A",
-   "room": "2.1",
-   "group": "Grado 4 - 1C",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "ABP_A [2.1]"
-  },
-  {
-   "subject": "ACII_A",
-   "room": "2.2",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "ACII_A [2.2]"
-  },
-  {
-   "subject": "SD_9",
-   "room": "2.4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "SD_9 [2.4/Elect]"
-  },
-  {
-   "subject": "IC_A",
-   "room": "3.1",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "IC_A [3.1]"
-  },
-  {
-   "subject": "ININ_A",
-   "room": "3.2",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "ININ_A [3.2]"
-  },
-  {
-   "subject": "AM_3",
-   "room": "L30A",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "AM_3 [L30A]"
-  },
-  {
-   "subject": "Junta de Facultades - Decanato (Pili)",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "11:00",
-   "end": "12:00",
-   "raw": "Junta de Facultades - Decanato (Pili)"
-  },
-  {
-   "subject": "Reserva María Encarnación González Rufino",
-   "room": "Salon de graos",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:00",
-   "end": "14:00",
-   "raw": "Reserva María Encarnación González Rufino"
-  },
-  {
-   "subject": "AM_A",
-   "room": "2.1",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "AM_A [2.1]"
-  },
-  {
-   "subject": "BDII_A",
-   "room": "2.3",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:15",
-   "raw": "BDII_A [2.3]"
-  },
-  {
-   "subject": "SD_10",
-   "room": "2.4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:15",
-   "raw": "SD_10 [2.4/Elect]"
-  },
-  {
-   "subject": "ALG_A",
-   "room": "3.1",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:15",
-   "raw": "ALG_A [3.1]"
-  },
-  {
-   "subject": "RCII_8",
-   "room": "Automática",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "RCII_8 [AUTOM]"
-  },
-  {
-   "subject": "IC_3",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "IC_3 [L30A]"
-  },
-  {
-   "subject": "AL_1",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:15",
-   "raw": "AL_1 [L31A]"
-  },
-  {
-   "subject": "ININ_2",
-   "room": "L31B",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "ININ_2 [L31B]"
-  },
-  {
-   "subject": "TPMD_1",
-   "room": "L38",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "TPMD_1 [L38]"
-  },
-  {
-   "subject": "SSI_4",
-   "room": "SO1",
-   "group": "Grado 4 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "SSI_4 [SO1]"
-  },
-  {
-   "subject": "CDA_5",
-   "room": "SO2",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "CDA_5 [SO2]"
-  },
-  {
-   "subject": "EST_6",
-   "room": "SO3",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "EST_6 [SO3]"
-  },
-  {
-   "subject": "PROI_7",
-   "room": "SO4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "PROI_7 [SO4]"
-  },
-  {
-   "subject": "TSW_2",
-   "room": "SO5",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "TSW_2 [SO5]"
-  },
-  {
-   "subject": "AEDII_4",
-   "room": "SO6",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "AEDII_4 [SO6]"
-  },
-  {
-   "subject": "ISI_1",
-   "room": "SO7",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "ISI_1 [SO7]"
-  },
-  {
-   "subject": "ABP_1",
-   "room": "SO8",
-   "group": "Grado 4 - 1C",
-   "date": "2026-11-25",
-   "start": "12:30",
-   "end": "14:30",
-   "raw": "ABP_1 [SO8]"
-  },
-  {
-   "subject": "CV1.x",
-   "room": "SO5",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "CV1.x [SO5]"
-  },
-  {
-   "subject": "SD_5",
-   "room": "2.4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "17:45",
-   "raw": "SD_5 [2.4/Elect]"
-  },
-  {
-   "subject": "RCII_1",
-   "room": "Automática",
-   "group": "Grado 3 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "RCII_1 [AUTOM]"
-  },
-  {
-   "subject": "AM_1",
-   "room": "L38",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "17:45",
-   "raw": "AM_1 [L38]"
-  },
-  {
-   "subject": "SSI_3",
-   "room": "SO1",
-   "group": "Grado 4 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "SSI_3 [SO1]"
-  },
-  {
-   "subject": "TSW_1",
-   "room": "SO2",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "TSW_1 [SO2]"
-  },
-  {
-   "subject": "EST_3",
-   "room": "SO3",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "EST_3 [SO3]"
-  },
-  {
-   "subject": "PROI_4",
-   "room": "SO4",
-   "group": "Grado 1 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "PROI_4 [SO4]"
-  },
-  {
-   "subject": "AEDII_1",
-   "room": "SO7",
-   "group": "Grado 2 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "AEDII_1 [SO7]"
-  },
-  {
-   "subject": "ABP_2",
-   "room": "SO8",
-   "group": "Grado 4 - 1C",
-   "date": "2026-11-25",
-   "start": "16:00",
-   "end": "18:00",
-   "raw": "ABP_2 [SO8]"
-  },
-  {
-   "subject": "SGI (MEI)",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "SGI (MEI) [L30A]"
-  },
-  {
-   "subject": "SASO (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "SASO (MEI) [L31A]"
-  },
-  {
-   "subject": "NLU",
-   "room": "SO5",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "17:00",
-   "end": "18:30",
-   "raw": "NLU [SO5]"
-  },
-  {
-   "subject": "COG",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "17:00",
-   "end": "18:30",
-   "raw": "COG [SO6]"
-  },
-  {
-   "subject": "NLU.x",
-   "room": "SO5",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "18:30",
-   "end": "20:00",
-   "raw": "NLU.x [SO5]"
-  },
-  {
-   "subject": "CYB",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2026-11-25",
-   "start": "18:30",
-   "end": "20:00",
-   "raw": "CYB [SO6]"
   },
   {
    "subject": "PROI_B",
@@ -2422,15 +1819,6 @@
    "raw": "RP.x [SO5]"
   },
   {
-   "subject": "ACII_5: Grupo Reducido Segunda Prueba",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-01",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ACII_5: Grupo Reducido Segunda Prueba"
-  },
-  {
    "subject": "ACII_4: Grupo Reducido Segunda Prueba",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -2438,6 +1826,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ACII_4: Grupo Reducido Segunda Prueba"
+  },
+  {
+   "subject": "ACII_5: Grupo Reducido Segunda Prueba",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-01",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ACII_5: Grupo Reducido Segunda Prueba"
   },
   {
    "subject": "SOI_A: segunda prueba de teoría (Aula Magna - tema 3 y su actividad)",
@@ -4195,6 +3592,24 @@
    "raw": "EST_2 [SO3]"
   },
   {
+   "subject": "Reserva Pedro Cuesta Morales",
+   "room": "SO4",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-03",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "Reserva Pedro Cuesta Morales"
+  },
+  {
+   "subject": "PROI_4",
+   "room": "SO5",
+   "group": "Grado 1 - 1C",
+   "date": "2026-12-03",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "PROI_4 [SO5]"
+  },
+  {
    "subject": "DIA_2",
    "room": "SO6",
    "group": "Grado 4 - 1C",
@@ -4229,6 +3644,15 @@
    "start": "12:45",
    "end": "14:30",
    "raw": "SIAX_A [3.2]"
+  },
+  {
+   "subject": "Reunion del PUM - Concepción Pérez Lamela",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-03",
+   "start": "15:30",
+   "end": "16:30",
+   "raw": "Reunion del PUM - Concepción Pérez Lamela"
   },
   {
    "subject": "FMI_2",
@@ -4366,15 +3790,6 @@
    "raw": "Examen prácticas EST -GREI (grupos reducidos)"
   },
   {
-   "subject": "PROI - PROI_B: Proba Cuestionario",
-   "room": "Aula Magna",
-   "group": "Grado 1 - 1C",
-   "date": "2026-12-04",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "PROI - PROI_B: Proba Cuestionario [Magna]"
-  },
-  {
    "subject": "PROI - PROI_A: Proba Cuestionario",
    "room": "Aula Magna",
    "group": "Grado 1 - 1C",
@@ -4382,6 +3797,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "PROI - PROI_A: Proba Cuestionario [Magna]"
+  },
+  {
+   "subject": "PROI - PROI_B: Proba Cuestionario",
+   "room": "Aula Magna",
+   "group": "Grado 1 - 1C",
+   "date": "2026-12-04",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "PROI - PROI_B: Proba Cuestionario [Magna]"
   },
   {
    "subject": "PROI_A",
@@ -4647,7 +4071,7 @@
   {
    "subject": "PROI_4",
    "room": "SO5",
-   "group": "Grado 1 - 1C",
+   "group": "Ocupación Aulas",
    "date": "2026-12-04",
    "start": "10:30",
    "end": "12:30",
@@ -4942,15 +4366,6 @@
    "raw": "ESI (MEI) [L31A]"
   },
   {
-   "subject": "ACII_7: Grupo Reducido Segunda Prueba",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-07",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ACII_7: Grupo Reducido Segunda Prueba"
-  },
-  {
    "subject": "ACII_8: Grupo Reducido Segunda Prueba",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -4958,6 +4373,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ACII_8: Grupo Reducido Segunda Prueba"
+  },
+  {
+   "subject": "ACII_1: Grupo Reducido Segunda Prueba",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-07",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ACII_1: Grupo Reducido Segunda Prueba"
   },
   {
    "subject": "ACII_2: Grupo Reducido Segunda Prueba",
@@ -4969,13 +4393,13 @@
    "raw": "ACII_2: Grupo Reducido Segunda Prueba"
   },
   {
-   "subject": "ACII_1: Grupo Reducido Segunda Prueba",
+   "subject": "ACII_7: Grupo Reducido Segunda Prueba",
    "room": null,
    "group": "Grado 2 - 1C",
    "date": "2026-12-07",
    "start": "00:00",
    "end": "23:59",
-   "raw": "ACII_1: Grupo Reducido Segunda Prueba"
+   "raw": "ACII_7: Grupo Reducido Segunda Prueba"
   },
   {
    "subject": "Presentaciones trabajo teórico",
@@ -7642,15 +7066,6 @@
    "raw": "CAN_A [3.1]"
   },
   {
-   "subject": "Exame parcial PROI_6",
-   "room": "Aula Magna",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-14",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "Exame parcial PROI_6"
-  },
-  {
    "subject": "Reserva Manuel Pájaro Diéguez",
    "room": "Aula Magna",
    "group": "Ocupación Aulas",
@@ -7658,6 +7073,15 @@
    "start": "10:30",
    "end": "12:30",
    "raw": "Reserva Manuel Pájaro Diéguez"
+  },
+  {
+   "subject": "Exame parcial PROI_6",
+   "room": "Aula Magna",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-14",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "Exame parcial PROI_6"
   },
   {
    "subject": "ACII_7",
@@ -8155,15 +7579,6 @@
    "raw": "ISI_3: Proba práctica 2"
   },
   {
-   "subject": "ISI_6: Proba práctica 2",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-15",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ISI_6: Proba práctica 2"
-  },
-  {
    "subject": "ISI_B: Proba obxectiva 2",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -8173,6 +7588,15 @@
    "raw": "ISI_B: Proba obxectiva 2"
   },
   {
+   "subject": "ISI_6: Proba práctica 2",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-15",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ISI_6: Proba práctica 2"
+  },
+  {
    "subject": "ISI_8: Proba práctica 2",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -8180,6 +7604,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ISI_8: Proba práctica 2"
+  },
+  {
+   "subject": "Reserva Vicerrectoría",
+   "room": "Salón de Actos",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-15",
+   "start": "08:00",
+   "end": "14:00",
+   "raw": "Reserva Vicerrectoría"
   },
   {
    "subject": "FMI_A",
@@ -8650,6 +8083,15 @@
    "raw": "ABP_3 [SO8]"
   },
   {
+   "subject": "Reserva Ma Encarnación González Rufino",
+   "room": "Seminario 40",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-15",
+   "start": "12:30",
+   "end": "13:30",
+   "raw": "Reserva Ma Encarnación González Rufino"
+  },
+  {
    "subject": "CV1",
    "room": "SO5",
    "group": "Ocupación Aulas",
@@ -8866,13 +8308,13 @@
    "raw": "Exame Bloque III Análise Matemática [Aula Magna]"
   },
   {
-   "subject": "Actividades Confederación Hidrográfica - Pedro Araujo",
+   "subject": "Reserva Vicerrectoría",
    "room": "Salón de Actos",
    "group": "Ocupación Aulas",
    "date": "2026-12-16",
    "start": "08:00",
-   "end": "15:00",
-   "raw": "Actividades Confederación Hidrográfica - Pedro Araujo"
+   "end": "14:00",
+   "raw": "Reserva Vicerrectoría"
   },
   {
    "subject": "AM_B",
@@ -10684,6 +10126,15 @@
    "raw": "ESI (MEI) [L31A]"
   },
   {
+   "subject": "Reserva Ma Encarnación González Rufino",
+   "room": "Seminario 40",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-21",
+   "start": "10:30",
+   "end": "11:30",
+   "raw": "Reserva Ma Encarnación González Rufino"
+  },
+  {
    "subject": "Defensa Plaza Profesor Titular - Daniel Arena",
    "room": "Salón de Graos",
    "group": "Ocupación Aulas",
@@ -11008,15 +10459,6 @@
    "raw": "[EXAM] CV1 MIA [SO5]"
   },
   {
-   "subject": "PeP (MEI)",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-11",
-   "start": "17:00",
-   "end": "20:00",
-   "raw": "[EXAM] PeP (MEI) [L30A]"
-  },
-  {
    "subject": "LII (MEI)",
    "room": "L30A",
    "group": "Ocupación Aulas",
@@ -11024,6 +10466,15 @@
    "start": "17:00",
    "end": "20:00",
    "raw": "[EXAM] LII (MEI) [L30A]"
+  },
+  {
+   "subject": "PeP (MEI)",
+   "room": "L30A",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-11",
+   "start": "17:00",
+   "end": "20:00",
+   "raw": "[EXAM] PeP (MEI) [L30A]"
   },
   {
    "subject": "EST - 1Cuadrimestre",
@@ -11935,15 +11386,6 @@
    "raw": "[EXAM] XCS (MEI) [L30A]"
   },
   {
-   "subject": "Segunda prueba teórica",
-   "room": null,
-   "group": "Grado 4 - 1C",
-   "date": "2027-01-21",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "[DAI] Segunda prueba teórica"
-  },
-  {
    "subject": "Segunda prueba práctica",
    "room": null,
    "group": "Grado 4 - 1C",
@@ -11951,6 +11393,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "[DAI] Segunda prueba práctica"
+  },
+  {
+   "subject": "Segunda prueba teórica",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-21",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "[DAI] Segunda prueba teórica"
   },
   {
    "subject": "DAI - 1Cuadrimestre",
@@ -12142,15 +11593,6 @@
    "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
   },
   {
-   "subject": "Evaluación global",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2027-01-22",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "[AEDII] Evaluación global"
-  },
-  {
    "subject": "Tercera prueba: Esquemas algorítmicos",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -12160,13 +11602,13 @@
    "raw": "[AEDII] Tercera prueba: Esquemas algorítmicos"
   },
   {
-   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
+   "subject": "Evaluación global",
    "room": null,
-   "group": "Grado 4 - 1C",
+   "group": "Grado 2 - 1C",
    "date": "2027-01-22",
    "start": "00:00",
    "end": "23:59",
-   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
+   "raw": "[AEDII] Evaluación global"
   },
   {
    "subject": "DAGSS Evaluación continua: Defensa final del proyecto",
@@ -12176,6 +11618,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "DAGSS Evaluación continua: Defensa final del proyecto"
+  },
+  {
+   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-22",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
   },
   {
    "subject": "AED II - 1Cuadrimestre",
@@ -12817,15 +12268,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-25",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -12833,6 +12275,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-25",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -14437,15 +13888,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-28",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -14453,6 +13895,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-28",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -14932,15 +14383,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-01",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -14948,6 +14390,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-01",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -14966,6 +14417,15 @@
    "start": "18:30",
    "end": "20:00",
    "raw": "AIPM.x [SO5]"
+  },
+  {
+   "subject": "Reserva Vicerrectoría",
+   "room": "Salón de Actos",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-02",
+   "start": "08:00",
+   "end": "14:00",
+   "raw": "Reserva Vicerrectoría"
   },
   {
    "subject": "HAE_4",
@@ -15488,6 +14948,15 @@
    "start": "18:30",
    "end": "20:00",
    "raw": "TXAI.x [SO6]"
+  },
+  {
+   "subject": "Reserva Vicerrectoría",
+   "room": "Salón de Actos",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-03",
+   "start": "08:00",
+   "end": "14:00",
+   "raw": "Reserva Vicerrectoría"
   },
   {
    "subject": "ACI_B",
@@ -16516,15 +15985,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-04",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -16532,6 +15992,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-04",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -17461,15 +16930,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-11",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -17477,6 +16937,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-11",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -18352,15 +17821,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-15",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -18368,6 +17828,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-15",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -19936,15 +19405,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-18",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -19952,6 +19412,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-18",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -20818,15 +20287,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-22",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -20834,6 +20294,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-22",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -21277,15 +20746,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-23",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -21293,6 +20753,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-23",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -22402,15 +21871,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-25",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -22418,6 +21878,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-25",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -23284,15 +22753,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-01",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -23300,6 +22760,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-01",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -23743,15 +23212,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-02",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -23759,6 +23219,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-02",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -24877,15 +24346,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-04",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -24893,6 +24353,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-04",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -25750,15 +25219,6 @@
    "raw": "Informática Básica"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-08",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -25766,6 +25226,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-08",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "AIPM",
@@ -27370,15 +26839,6 @@
    "raw": "DGP_4 [SO7]"
   },
   {
-   "subject": "ACCSI (MEI)",
-   "room": "L31A",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-11",
-   "start": "17:00",
-   "end": "20:15",
-   "raw": "ACCSI (MEI) [L31A]"
-  },
-  {
    "subject": "AXS (MEI)",
    "room": "L31A",
    "group": "Ocupación Aulas",
@@ -27386,6 +26846,15 @@
    "start": "17:00",
    "end": "20:15",
    "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-11",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
   },
   {
    "subject": "ML2",
@@ -27404,6 +26873,384 @@
    "start": "18:30",
    "end": "20:00",
    "raw": "ML2.x [SO6]"
+  },
+  {
+   "subject": "EJIA_A",
+   "room": "3.2",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "EJIA_A [3.2]"
+  },
+  {
+   "subject": "AP_2",
+   "room": "Automática",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "AP_2 [AUTOM]"
+  },
+  {
+   "subject": "ALF_3",
+   "room": "L37",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "ALF_3 [L37]"
+  },
+  {
+   "subject": "ISII_3",
+   "room": "SO1",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "ISII_3 [SO1]"
+  },
+  {
+   "subject": "SI_5",
+   "room": "SO2",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "SI_5 [SO2]"
+  },
+  {
+   "subject": "CDI_8",
+   "room": "SO4",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "CDI_8 [SO4]"
+  },
+  {
+   "subject": "AEDI_B",
+   "room": "2.1",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "AEDI_B [2.1]"
+  },
+  {
+   "subject": "BDI_B",
+   "room": "2.2",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "BDI_B [2.2]"
+  },
+  {
+   "subject": "DGP_A",
+   "room": "2.3",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "DGP_A [2.3]"
+  },
+  {
+   "subject": "TCL_2",
+   "room": "2.4",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "TCL_2 [2.4]"
+  },
+  {
+   "subject": "AL_3",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "AL_3 [L30A]"
+  },
+  {
+   "subject": "LOX_3",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "LOX_3 [L31A]"
+  },
+  {
+   "subject": "EST_1",
+   "room": "L38",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "EST_1 [L38]"
+  },
+  {
+   "subject": "LOX_A",
+   "room": "3.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "LOX_A [3.1]"
+  },
+  {
+   "subject": "AP_8",
+   "room": "Automática",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "AP_8 [AUTOM]"
+  },
+  {
+   "subject": "ABIA_1",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "ABIA_1 [L31A]"
+  },
+  {
+   "subject": "APAUII_1",
+   "room": "L31B",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "APAUII_1 [L31B]"
+  },
+  {
+   "subject": "ALF_2",
+   "room": "L37",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "ALF_2 [L37]"
+  },
+  {
+   "subject": "TALF_3",
+   "room": "L38",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "TALF_3 [L38]"
+  },
+  {
+   "subject": "RCI_6",
+   "room": "SO3",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "RCI_6 [SO3]"
+  },
+  {
+   "subject": "CDI_7",
+   "room": "SO4",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "CDI_7 [SO4]"
+  },
+  {
+   "subject": "PROII_6",
+   "room": "SO5",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "PROII_6 [SO5]"
+  },
+  {
+   "subject": "SI_4",
+   "room": "SO7",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "SI_4 [SO7]"
+  },
+  {
+   "subject": "BDI_A",
+   "room": "2.2",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "BDI_A [2.2]"
+  },
+  {
+   "subject": "TCL_5",
+   "room": "2.4",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "TCL_5 [2.4]"
+  },
+  {
+   "subject": "EJIA_2",
+   "room": "3.2",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "EJIA_2 [3.2]"
+  },
+  {
+   "subject": "AL_7",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "AL_7 [L30A]"
+  },
+  {
+   "subject": "AEDI_A",
+   "room": "2.1",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "AEDI_A [2.1]"
+  },
+  {
+   "subject": "DGP_B",
+   "room": "2.3",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "DGP_B [2.3]"
+  },
+  {
+   "subject": "TCL_9",
+   "room": "2.4",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "TCL_9 [2.4]"
+  },
+  {
+   "subject": "ALF_A",
+   "room": "3.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "ALF_A [3.1]"
+  },
+  {
+   "subject": "AP_5",
+   "room": "Automática",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "AP_5 [AUTOM]"
+  },
+  {
+   "subject": "AL_8",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "AL_8 [L30A]"
+  },
+  {
+   "subject": "APAUII_3",
+   "room": "L31B",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "APAUII_3 [L31B]"
+  },
+  {
+   "subject": "EST_2",
+   "room": "L38",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "EST_2 [L38]"
+  },
+  {
+   "subject": "RCI_4",
+   "room": "SO3",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "RCI_4 [SO3]"
+  },
+  {
+   "subject": "CDI_2",
+   "room": "SO4",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "CDI_2 [SO4]"
+  },
+  {
+   "subject": "SOII_7",
+   "room": "SO6",
+   "group": "Grado 2 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SOII_7 [SO6]"
+  },
+  {
+   "subject": "SI_1",
+   "room": "SO7",
+   "group": "Grado 3 - 1C",
+   "date": "2027-03-12",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SI_1 [SO7]"
+  },
+  {
+   "subject": "MAS",
+   "room": "SO5",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "MAS [SO5]"
+  },
+  {
+   "subject": "DXI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "DXI (MEI) [L31A]"
+  },
+  {
+   "subject": "MAS.r",
+   "room": "SO5",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-12",
+   "start": "17:00",
+   "end": "18:30",
+   "raw": "MAS.r [SO5]"
   }
  ]
 }
