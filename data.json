@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T05:46:33",
+ "generated_at": "2026-12-16T16:56:17",
  "timezone": "Europe/Madrid",
  "calendar_count": 91,
  "successful_calendars": 71,
- "event_count": 2741,
- "duplicate_events_skipped": 1422,
+ "event_count": 2747,
+ "duplicate_events_skipped": 1417,
  "room_calendars": {
   "Aula 2.1": "c_8215f375fc0a944d31f42dc3231170b3cf879554c2ddd2e77b06a78974fced0f@group.calendar.google.com",
   "Aula 2.2": "c_c9a41a2e44e97156defe4dc92b01bef3b43f3886fa232ae116ad84d0e718eb5f@group.calendar.google.com",
@@ -1882,15 +1882,6 @@
    "raw": "[DAI] Presentaciones trabajo teórico"
   },
   {
-   "subject": "DAGSS Evaluación continua: 3ª defensa seguimiento proyecto",
-   "room": null,
-   "group": "Grado 4 - 1C",
-   "date": "2026-12-14",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "DAGSS Evaluación continua: 3ª defensa seguimiento proyecto"
-  },
-  {
    "subject": "DAGSS Evaluación continua: Exposiciones orales",
    "room": null,
    "group": "Grado 4 - 1C",
@@ -1898,6 +1889,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "DAGSS Evaluación continua: Exposiciones orales"
+  },
+  {
+   "subject": "DAGSS Evaluación continua: 3ª defensa seguimiento proyecto",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2026-12-14",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "DAGSS Evaluación continua: 3ª defensa seguimiento proyecto"
   },
   {
    "subject": "PROI - PROI_2, PROI_6, PROI_8: Proba Práctica",
@@ -2080,15 +2080,6 @@
    "raw": "CAN_A [3.1]"
   },
   {
-   "subject": "Exame parcial PROI_6",
-   "room": "Aula Magna",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-14",
-   "start": "10:30",
-   "end": "12:30",
-   "raw": "Exame parcial PROI_6"
-  },
-  {
    "subject": "Reserva Manuel Pájaro Diéguez",
    "room": "Aula Magna",
    "group": "Ocupación Aulas",
@@ -2096,6 +2087,15 @@
    "start": "10:30",
    "end": "12:30",
    "raw": "Reserva Manuel Pájaro Diéguez"
+  },
+  {
+   "subject": "Exame parcial PROI_6",
+   "room": "Aula Magna",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-14",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "Exame parcial PROI_6"
   },
   {
    "subject": "ACII_7",
@@ -2584,13 +2584,13 @@
    "raw": "RP.x [SO5]"
   },
   {
-   "subject": "ISI_3: Proba práctica 2",
+   "subject": "ISI_B: Proba obxectiva 2",
    "room": null,
    "group": "Grado 2 - 1C",
    "date": "2026-12-15",
    "start": "00:00",
    "end": "23:59",
-   "raw": "ISI_3: Proba práctica 2"
+   "raw": "ISI_B: Proba obxectiva 2"
   },
   {
    "subject": "ISI_8: Proba práctica 2",
@@ -2602,6 +2602,15 @@
    "raw": "ISI_8: Proba práctica 2"
   },
   {
+   "subject": "ISI_3: Proba práctica 2",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-15",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ISI_3: Proba práctica 2"
+  },
+  {
    "subject": "ISI_6: Proba práctica 2",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -2609,15 +2618,6 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ISI_6: Proba práctica 2"
-  },
-  {
-   "subject": "ISI_B: Proba obxectiva 2",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-15",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ISI_B: Proba obxectiva 2"
   },
   {
    "subject": "Reserva Vicerrectoría",
@@ -3349,15 +3349,6 @@
    "raw": "AIH [SO6]"
   },
   {
-   "subject": "ISI_1: Proba práctica 2",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-16",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ISI_1: Proba práctica 2"
-  },
-  {
    "subject": "ISI_7: Proba práctica 2",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -3365,6 +3356,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ISI_7: Proba práctica 2"
+  },
+  {
+   "subject": "ISI_1: Proba práctica 2",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-16",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ISI_1: Proba práctica 2"
   },
   {
    "subject": "Exame Bloque III Análise Matemática",
@@ -4060,15 +4060,6 @@
    "raw": "CYB [SO6]"
   },
   {
-   "subject": "ISI_4: Proba práctica 2",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2026-12-17",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "ISI_4: Proba práctica 2"
-  },
-  {
    "subject": "ISI_5: Proba práctica 2",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -4076,6 +4067,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "ISI_5: Proba práctica 2"
+  },
+  {
+   "subject": "ISI_4: Proba práctica 2",
+   "room": null,
+   "group": "Grado 2 - 1C",
+   "date": "2026-12-17",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "ISI_4: Proba práctica 2"
   },
   {
    "subject": "SOI: segunda prueba de prácticas (grupos reducidos)",
@@ -4312,9 +4312,18 @@
    "raw": "PROI_9 [SO6]"
   },
   {
-   "subject": "SSI_A",
+   "subject": "SSI_A (semana sin docencia)",
    "room": "2.1",
    "group": "Grado 4 - 1C",
+   "date": "2026-12-17",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "SSI_A [2.1] (semana sin docencia)"
+  },
+  {
+   "subject": "SSI_A",
+   "room": "2.1",
+   "group": "Ocupación Aulas",
    "date": "2026-12-17",
    "start": "10:45",
    "end": "12:30",
@@ -4510,9 +4519,18 @@
    "raw": "SOI_1 [SO1]"
   },
   {
-   "subject": "SSI_5",
+   "subject": "SSI_5 (semana sin docencia)",
    "room": "SO2",
    "group": "Grado 4 - 1C",
+   "date": "2026-12-17",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SSI_5 [SO2] (semana sin docencia)"
+  },
+  {
+   "subject": "SSI_5",
+   "room": "SO2",
+   "group": "Ocupación Aulas",
    "date": "2026-12-17",
    "start": "12:30",
    "end": "14:30",
@@ -4807,9 +4825,18 @@
    "raw": "RED_2 [L38]"
   },
   {
-   "subject": "SSI_1",
+   "subject": "SSI_1 (semana sin docencia)",
    "room": "SO2",
    "group": "Grado 4 - 1C",
+   "date": "2026-12-18",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "SSI_1 [SO2] (semana sin docencia)"
+  },
+  {
+   "subject": "SSI_1",
+   "room": "SO2",
+   "group": "Ocupación Aulas",
    "date": "2026-12-18",
    "start": "08:30",
    "end": "10:30",
@@ -4906,6 +4933,15 @@
    "raw": "SALÓN DE ACTOS  EX. FÍSICA"
   },
   {
+   "subject": "Reserva María Novo Lourés",
+   "room": "Seminario 40",
+   "group": "Ocupación Aulas",
+   "date": "2026-12-18",
+   "start": "09:00",
+   "end": "11:00",
+   "raw": "Reserva María Novo Lourés"
+  },
+  {
    "subject": "SALÓN DE GRAOS  \"XUNTA DE CENTRO ESEI\"",
    "room": "Salón de Graos",
    "group": "Ocupación Aulas",
@@ -4996,9 +5032,18 @@
    "raw": "BDII_1 [SO1]"
   },
   {
-   "subject": "SSI_2",
+   "subject": "SSI_2 (semana sin docencia)",
    "room": "SO2",
    "group": "Grado 4 - 1C",
+   "date": "2026-12-18",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "SSI_2 [SO2] (semana sin docencia)"
+  },
+  {
+   "subject": "SSI_2",
+   "room": "SO2",
+   "group": "Ocupación Aulas",
    "date": "2026-12-18",
    "start": "10:30",
    "end": "12:30",
@@ -5230,9 +5275,18 @@
    "raw": "SOI_8 [SO1]"
   },
   {
-   "subject": "SSI_6",
+   "subject": "SSI_6 (semana sin docencia)",
    "room": "SO2",
    "group": "Grado 4 - 1C",
+   "date": "2026-12-18",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SSI_6 [SO2] (semana sin docencia)"
+  },
+  {
+   "subject": "SSI_6",
+   "room": "SO2",
+   "group": "Ocupación Aulas",
    "date": "2026-12-18",
    "start": "12:30",
    "end": "14:30",
@@ -5653,15 +5707,6 @@
    "raw": "[EXAM] CV1 MIA [SO5]"
   },
   {
-   "subject": "LII (MEI)",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-11",
-   "start": "17:00",
-   "end": "20:00",
-   "raw": "[EXAM] LII (MEI) [L30A]"
-  },
-  {
    "subject": "PeP (MEI)",
    "room": "L30A",
    "group": "Ocupación Aulas",
@@ -5669,6 +5714,15 @@
    "start": "17:00",
    "end": "20:00",
    "raw": "[EXAM] PeP (MEI) [L30A]"
+  },
+  {
+   "subject": "LII (MEI)",
+   "room": "L30A",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-11",
+   "start": "17:00",
+   "end": "20:00",
+   "raw": "[EXAM] LII (MEI) [L30A]"
   },
   {
    "subject": "EST - 1Cuadrimestre",
@@ -6643,15 +6697,6 @@
    "raw": "[EXAM] XCS (MEI) [L30A]"
   },
   {
-   "subject": "Segunda prueba práctica",
-   "room": null,
-   "group": "Grado 4 - 1C",
-   "date": "2027-01-21",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "[DAI] Segunda prueba práctica"
-  },
-  {
    "subject": "Segunda prueba teórica",
    "room": null,
    "group": "Grado 4 - 1C",
@@ -6659,6 +6704,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "[DAI] Segunda prueba teórica"
+  },
+  {
+   "subject": "Segunda prueba práctica",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-21",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "[DAI] Segunda prueba práctica"
   },
   {
    "subject": "DAI - 1Cuadrimestre",
@@ -6859,15 +6913,6 @@
    "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
   },
   {
-   "subject": "Tercera prueba: Esquemas algorítmicos",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2027-01-22",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "[AEDII] Tercera prueba: Esquemas algorítmicos"
-  },
-  {
    "subject": "Evaluación global",
    "room": null,
    "group": "Grado 2 - 1C",
@@ -6877,13 +6922,13 @@
    "raw": "[AEDII] Evaluación global"
   },
   {
-   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
+   "subject": "Tercera prueba: Esquemas algorítmicos",
    "room": null,
-   "group": "Grado 4 - 1C",
+   "group": "Grado 2 - 1C",
    "date": "2027-01-22",
    "start": "00:00",
    "end": "23:59",
-   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
+   "raw": "[AEDII] Tercera prueba: Esquemas algorítmicos"
   },
   {
    "subject": "DAGSS Evaluación continua: Defensa final del proyecto",
@@ -6893,6 +6938,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "DAGSS Evaluación continua: Defensa final del proyecto"
+  },
+  {
+   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-22",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
   },
   {
    "subject": "AED II - 1Cuadrimestre",
@@ -7084,13 +7138,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-01-25",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -7903,13 +7957,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-01-26",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -9199,13 +9253,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-01",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -10018,13 +10072,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-02",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -12637,13 +12691,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-15",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -13447,13 +13501,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-16",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -15112,13 +15166,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-22",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -15931,13 +15985,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-02-23",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -16030,15 +16084,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-23",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -16046,6 +16091,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-23",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -17587,13 +17641,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-01",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -18397,13 +18451,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-02",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -18496,15 +18550,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-02",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -18512,6 +18557,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-02",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -20053,13 +20107,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-08",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -20890,13 +20944,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-09",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -20989,15 +21043,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-09",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -21005,6 +21050,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-09",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -22555,13 +22609,13 @@
    "raw": "AL_A [2.1]"
   },
   {
-   "subject": "HAE_8",
+   "subject": "HAE_7",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-15",
    "start": "08:30",
    "end": "10:30",
-   "raw": "HAE_8 [Elect]"
+   "raw": "HAE_7 [Elect]"
   },
   {
    "subject": "PROII_2",
@@ -23383,13 +23437,13 @@
    "raw": "AP_3 [AUTOM]"
   },
   {
-   "subject": "HAE_7",
+   "subject": "HAE_8",
    "room": "Elect",
    "group": "Grado 3 - 1C",
    "date": "2027-03-16",
    "start": "12:30",
    "end": "14:30",
-   "raw": "HAE_7 [Elect]"
+   "raw": "HAE_8 [Elect]"
   },
   {
    "subject": "XO_2",
@@ -23482,15 +23536,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "KRU",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-16",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "KRU [SO6]"
-  },
-  {
    "subject": "EC",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -23498,6 +23543,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "EC [SO6]"
+  },
+  {
+   "subject": "KRU",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-16",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "KRU [SO6]"
   },
   {
    "subject": "TCL_4",
