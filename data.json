@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T23:18:27",
+ "generated_at": "2026-12-30T05:42:53",
  "timezone": "Europe/Madrid",
  "calendar_count": 91,
  "successful_calendars": 71,
- "event_count": 2566,
- "duplicate_events_skipped": 1384,
+ "event_count": 2616,
+ "duplicate_events_skipped": 1420,
  "room_calendars": {
   "Aula 2.1": "c_8215f375fc0a944d31f42dc3231170b3cf879554c2ddd2e77b06a78974fced0f@group.calendar.google.com",
   "Aula 2.2": "c_c9a41a2e44e97156defe4dc92b01bef3b43f3886fa232ae116ad84d0e718eb5f@group.calendar.google.com",
@@ -36,60 +36,6 @@
   "Sala de Xuntas": "c_41d80fa80ecbcf291ed5f99ae646e96766d0b4ba50046ba0e95c8eef312c5fd5@group.calendar.google.com"
  },
  "events": [
-  {
-   "subject": "Defensa Plaza Profesor Titular - Daniel Arena",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "09:00",
-   "end": "14:00",
-   "raw": "Defensa Plaza Profesor Titular - Daniel Arena"
-  },
-  {
-   "subject": "Reserva Marta González González",
-   "room": "Seminario 40",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "10:45",
-   "end": "12:30",
-   "raw": "Reserva Marta González González"
-  },
-  {
-   "subject": "Móbiles e Productividade Dixital",
-   "room": "L31B",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "16:00",
-   "end": "19:00",
-   "raw": "Móbiles e Productividade Dixital"
-  },
-  {
-   "subject": "Introduccion a la Informatica",
-   "room": "SO8",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "16:00",
-   "end": "19:00",
-   "raw": "Introduccion a la Informatica"
-  },
-  {
-   "subject": "Introduccion a la Informatica",
-   "room": "SO9",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "16:00",
-   "end": "19:00",
-   "raw": "Introduccion a la Informatica"
-  },
-  {
-   "subject": "Móbiles e Productividad Dixital",
-   "room": "3.2",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-22",
-   "start": "16:30",
-   "end": "18:30",
-   "raw": "Móbiles e Productividad Dixital [3.2]"
-  },
   {
    "subject": "Móbiles e Productividade Dixital",
    "room": "L31B",
@@ -1626,7 +1572,7 @@
    "group": "Ocupación Aulas",
    "date": "2027-01-21",
    "start": "17:00",
-   "end": "20:00",
+   "end": "05:00",
    "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
   },
   {
@@ -1635,17 +1581,8 @@
    "group": "Ocupación Aulas",
    "date": "2027-01-21",
    "start": "17:00",
-   "end": "05:00",
+   "end": "20:00",
    "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
-  },
-  {
-   "subject": "Evaluación global",
-   "room": null,
-   "group": "Grado 2 - 1C",
-   "date": "2027-01-22",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "[AEDII] Evaluación global"
   },
   {
    "subject": "Tercera prueba: Esquemas algorítmicos",
@@ -1657,13 +1594,13 @@
    "raw": "[AEDII] Tercera prueba: Esquemas algorítmicos"
   },
   {
-   "subject": "DAGSS Evaluación continua: Defensa final del proyecto",
+   "subject": "Evaluación global",
    "room": null,
-   "group": "Grado 4 - 1C",
+   "group": "Grado 2 - 1C",
    "date": "2027-01-22",
    "start": "00:00",
    "end": "23:59",
-   "raw": "DAGSS Evaluación continua: Defensa final del proyecto"
+   "raw": "[AEDII] Evaluación global"
   },
   {
    "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
@@ -1673,6 +1610,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
+  },
+  {
+   "subject": "DAGSS Evaluación continua: Defensa final del proyecto",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-22",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "DAGSS Evaluación continua: Defensa final del proyecto"
   },
   {
    "subject": "AED II - 1Cuadrimestre",
@@ -10810,15 +10756,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "KRU",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-02-23",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "KRU [SO6]"
-  },
-  {
    "subject": "EC",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -10826,6 +10763,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "EC [SO6]"
+  },
+  {
+   "subject": "KRU",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-02-23",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "KRU [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -15769,15 +15715,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "KRU",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-09",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "KRU [SO6]"
-  },
-  {
    "subject": "EC",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -15785,6 +15722,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "EC [SO6]"
+  },
+  {
+   "subject": "KRU",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-09",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "KRU [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -18262,15 +18208,6 @@
    "raw": "DGP_7 [SO7]"
   },
   {
-   "subject": "EC",
-   "room": "SO6",
-   "group": "Ocupación Aulas",
-   "date": "2027-03-16",
-   "start": "15:30",
-   "end": "17:00",
-   "raw": "EC [SO6]"
-  },
-  {
    "subject": "KRU",
    "room": "SO6",
    "group": "Ocupación Aulas",
@@ -18278,6 +18215,15 @@
    "start": "15:30",
    "end": "17:00",
    "raw": "KRU [SO6]"
+  },
+  {
+   "subject": "EC",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-03-16",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "EC [SO6]"
   },
   {
    "subject": "TCL_4",
@@ -23126,6 +23072,510 @@
    "room": "SO6",
    "group": "Ocupación Aulas",
    "date": "2027-04-07",
+   "start": "18:30",
+   "end": "20:00",
+   "raw": "WIST.r [SO6]"
+  },
+  {
+   "subject": "TCL_A",
+   "room": "2.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "TCL_A [2.1]"
+  },
+  {
+   "subject": "APS_2",
+   "room": "Automática",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "APS_2 [AUTOM]"
+  },
+  {
+   "subject": "BDI_4",
+   "room": "SO1",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "BDI_4 [SO1]"
+  },
+  {
+   "subject": "PROII_8",
+   "room": "SO3",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "PROII_8 [SO3]"
+  },
+  {
+   "subject": "AEDI_10",
+   "room": "SO4",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "AEDI_10 [SO4]"
+  },
+  {
+   "subject": "CCPD_3",
+   "room": "SO5",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "CCPD_3 [SO5]"
+  },
+  {
+   "subject": "SOII_2",
+   "room": "SO6",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "SOII_2 [SO6]"
+  },
+  {
+   "subject": "DGP_3",
+   "room": "SO7",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "08:30",
+   "end": "10:30",
+   "raw": "DGP_3 [SO7]"
+  },
+  {
+   "subject": "ISII_B",
+   "room": "2.2",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "ISII_B [2.2]"
+  },
+  {
+   "subject": "CDI_B",
+   "room": "2.3",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "CDI_B [2.3]"
+  },
+  {
+   "subject": "ALS_A",
+   "room": "3.1",
+   "group": "Grado 4 - 1C",
+   "date": "2027-04-08",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "ALS_A [3.1]"
+  },
+  {
+   "subject": "PIC_A",
+   "room": "3.2",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "08:45",
+   "end": "10:30",
+   "raw": "PIC_A [3.2]"
+  },
+  {
+   "subject": "XO_A",
+   "room": "3.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "XO_A [3.1]"
+  },
+  {
+   "subject": "ABIA_2",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "ABIA_2 [L31A]"
+  },
+  {
+   "subject": "PIC_2",
+   "room": "L31B",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "PIC_2 [L31B]"
+  },
+  {
+   "subject": "TALF_8",
+   "room": "L38",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "TALF_8 [L38]"
+  },
+  {
+   "subject": "BDI_7",
+   "room": "SO1",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "BDI_7 [SO1]"
+  },
+  {
+   "subject": "PROII_3",
+   "room": "SO3",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "PROII_3 [SO3]"
+  },
+  {
+   "subject": "FEJ_6",
+   "room": "SO4",
+   "group": "Grado 4 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "FEJ_6 [SO4]"
+  },
+  {
+   "subject": "CCPD_1",
+   "room": "SO5",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "CCPD_1 [SO5]"
+  },
+  {
+   "subject": "SOII_5",
+   "room": "SO6",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "SOII_5 [SO6]"
+  },
+  {
+   "subject": "DGP_6",
+   "room": "SO7",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "DGP_6 [SO7]"
+  },
+  {
+   "subject": "ALS_2",
+   "room": "SO8",
+   "group": "Grado 4 - 1C",
+   "date": "2027-04-08",
+   "start": "10:30",
+   "end": "12:30",
+   "raw": "ALS_2 [SO8]"
+  },
+  {
+   "subject": "ISII_A",
+   "room": "2.2",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "ISII_A [2.2]"
+  },
+  {
+   "subject": "TCL_10",
+   "room": "2.4",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "TCL_10 [2.4]"
+  },
+  {
+   "subject": "EJIA_3",
+   "room": "3.2",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "EJIA_3 [3.2]"
+  },
+  {
+   "subject": "ACI_1",
+   "room": "Automática",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "ACI_1 [AUTOM]"
+  },
+  {
+   "subject": "AL_4",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "10:45",
+   "end": "12:30",
+   "raw": "AL_4 [L30A]"
+  },
+  {
+   "subject": "TCL_B",
+   "room": "2.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "TCL_B [2.1]"
+  },
+  {
+   "subject": "CDI_A",
+   "room": "2.3",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "CDI_A [2.3]"
+  },
+  {
+   "subject": "ABIA_A",
+   "room": "3.1",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "ABIA_A [3.1]"
+  },
+  {
+   "subject": "EJIA_1",
+   "room": "3.2",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "EJIA_1 [3.2]"
+  },
+  {
+   "subject": "APS_1",
+   "room": "Automática",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "APS_1 [AUTOM]"
+  },
+  {
+   "subject": "AL_5",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "AL_5 [L30A]"
+  },
+  {
+   "subject": "XO_3",
+   "room": "L37",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:15",
+   "raw": "XO_3 [L37]"
+  },
+  {
+   "subject": "TALF_5",
+   "room": "L38",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "TALF_5 [L38]"
+  },
+  {
+   "subject": "ISII_6",
+   "room": "SO1",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "ISII_6 [SO1]"
+  },
+  {
+   "subject": "SI_7",
+   "room": "SO2",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SI_7 [SO2]"
+  },
+  {
+   "subject": "RCI_8",
+   "room": "SO3",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "RCI_8 [SO3]"
+  },
+  {
+   "subject": "FEJ_5",
+   "room": "SO4",
+   "group": "Grado 4 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "FEJ_5 [SO4]"
+  },
+  {
+   "subject": "PROII_2",
+   "room": "SO5",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "PROII_2 [SO5]"
+  },
+  {
+   "subject": "SOII_1",
+   "room": "SO6",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "SOII_1 [SO6]"
+  },
+  {
+   "subject": "ALS_1",
+   "room": "SO8",
+   "group": "Grado 4 - 1C",
+   "date": "2027-04-08",
+   "start": "12:30",
+   "end": "14:30",
+   "raw": "ALS_1 [SO8]"
+  },
+  {
+   "subject": "DL.x",
+   "room": "SO5",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "15:30",
+   "end": "17:00",
+   "raw": "DL.x [SO5]"
+  },
+  {
+   "subject": "AP_1",
+   "room": "Automática",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "AP_1 [AUTOM]"
+  },
+  {
+   "subject": "AL_9",
+   "room": "L30A",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "17:45",
+   "raw": "AL_9 [L30A]"
+  },
+  {
+   "subject": "ACI_6",
+   "room": "L38",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "17:45",
+   "raw": "ACI_6 [L38]"
+  },
+  {
+   "subject": "PROII_7",
+   "room": "SO1",
+   "group": "Grado 1 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "PROII_7 [SO1]"
+  },
+  {
+   "subject": "SI_2",
+   "room": "SO2",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "SI_2 [SO2]"
+  },
+  {
+   "subject": "RCI_3",
+   "room": "SO3",
+   "group": "Grado 2 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "RCI_3 [SO3]"
+  },
+  {
+   "subject": "CDI_1",
+   "room": "SO4",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "CDI_1 [SO4]"
+  },
+  {
+   "subject": "DGP_4",
+   "room": "SO7",
+   "group": "Grado 3 - 1C",
+   "date": "2027-04-08",
+   "start": "16:00",
+   "end": "18:00",
+   "raw": "DGP_4 [SO7]"
+  },
+  {
+   "subject": "ACCSI (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "ACCSI (MEI) [L31A]"
+  },
+  {
+   "subject": "AXS (MEI)",
+   "room": "L31A",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "17:00",
+   "end": "20:15",
+   "raw": "AXS (MEI) [L31A]"
+  },
+  {
+   "subject": "WIST",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
+   "start": "17:00",
+   "end": "18:30",
+   "raw": "WIST [SO6]"
+  },
+  {
+   "subject": "WIST.r",
+   "room": "SO6",
+   "group": "Ocupación Aulas",
+   "date": "2027-04-08",
    "start": "18:30",
    "end": "20:00",
    "raw": "WIST.r [SO6]"
