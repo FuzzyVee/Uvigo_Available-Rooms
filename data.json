@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:42:53",
+ "generated_at": "2026-12-30T13:56:09",
  "timezone": "Europe/Madrid",
  "calendar_count": 91,
  "successful_calendars": 71,
@@ -71,15 +71,6 @@
    "start": "16:30",
    "end": "18:30",
    "raw": "Móbiles e Productividad Dixital [3.2]"
-  },
-  {
-   "subject": "Reserva María Encarnación González Rufino",
-   "room": "Salon de graos",
-   "group": "Ocupación Aulas",
-   "date": "2026-12-30",
-   "start": "12:00",
-   "end": "14:30",
-   "raw": "Reserva María Encarnación González Rufino"
   },
   {
    "subject": "Móbiles e Productividade Dixital",
@@ -242,15 +233,6 @@
    "start": "10:30",
    "end": "12:30",
    "raw": "[EXAM] TM MIA [SO6]"
-  },
-  {
-   "subject": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-11",
-   "start": "11:00",
-   "end": "13:00",
-   "raw": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ"
   },
   {
    "subject": "CDA - 1Cuadrimestre",
@@ -532,6 +514,15 @@
    "raw": "[EXAM] WSEM (GRIA) [3.1]"
   },
   {
+   "subject": "Salón Graos- Ensaio Tese - Lucía Carrera",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-12",
+   "start": "16:00",
+   "end": "19:00",
+   "raw": "Salón Graos- Ensaio Tese - Lucía Carrera"
+  },
+  {
    "subject": "Móbiles e Productividad Dixital",
    "room": "3.2",
    "group": "Ocupación Aulas",
@@ -604,6 +595,15 @@
    "raw": "[EXAM] AIH MIA [SO5]"
   },
   {
+   "subject": "Salón Graos- Ensaio Tese - Lucía Carrera",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-13",
+   "start": "10:30",
+   "end": "13:00",
+   "raw": "Salón Graos- Ensaio Tese - Lucía Carrera"
+  },
+  {
    "subject": "MAIS (GREI)",
    "room": "3.1",
    "group": "Ocupación Aulas",
@@ -656,15 +656,6 @@
    "start": "09:00",
    "end": "12:00",
    "raw": "[EXAM] OpMa (GRIA) [SO8]"
-  },
-  {
-   "subject": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-14",
-   "start": "11:00",
-   "end": "13:00",
-   "raw": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ"
   },
   {
    "subject": "ABP - 1Cuadrimestre",
@@ -730,15 +721,6 @@
    "raw": "[EXAM] IS I (GREI) [L38]"
   },
   {
-   "subject": "SR (MEI)",
-   "room": "L30A",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-14",
-   "start": "17:00",
-   "end": "20:00",
-   "raw": "[EXAM] SR (MEI) [L30A]"
-  },
-  {
    "subject": "FBI (MEI)",
    "room": "L30A",
    "group": "Ocupación Aulas",
@@ -746,6 +728,15 @@
    "start": "17:00",
    "end": "20:00",
    "raw": "[EXAM] FBI (MEI) [L30A]"
+  },
+  {
+   "subject": "SR (MEI)",
+   "room": "L30A",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-14",
+   "start": "17:00",
+   "end": "20:00",
+   "raw": "[EXAM] SR (MEI) [L30A]"
   },
   {
    "subject": "DAGSS Evaluación continua: Entrega de proyecto de laboratorio",
@@ -865,15 +856,6 @@
    "raw": "[EXAM] COG MIA [SO5]"
   },
   {
-   "subject": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-15",
-   "start": "11:00",
-   "end": "13:00",
-   "raw": "SALÓN DE GRAOS ENSAIO TESIS ALBA PEREZ"
-  },
-  {
    "subject": "ININ (GRIA)",
    "room": "2.3",
    "group": "Ocupación Aulas",
@@ -917,6 +899,15 @@
    "start": "16:00",
    "end": "18:00",
    "raw": "[EXAM] ML1 MIA [SO5]"
+  },
+  {
+   "subject": "Salón Graos- Ensaio Tese - Lucía Carrera",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-15",
+   "start": "16:00",
+   "end": "19:00",
+   "raw": "Salón Graos- Ensaio Tese - Lucía Carrera"
   },
   {
    "subject": "SASO (MEI)",
@@ -1027,6 +1018,15 @@
    "raw": "[EXAM] IR1 MIA [SO5]"
   },
   {
+   "subject": "Salón Graos- Ensaio Tese - Lucía Carrera",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-18",
+   "start": "16:00",
+   "end": "19:00",
+   "raw": "Salón Graos- Ensaio Tese - Lucía Carrera"
+  },
+  {
    "subject": "ESI (MEI)",
    "room": "L30A",
    "group": "Ocupación Aulas",
@@ -1088,6 +1088,15 @@
    "start": "10:00",
    "end": "12:00",
    "raw": "[EXAM] RED (GRIA) [2.4]"
+  },
+  {
+   "subject": "Salón Graos- Ensaio Tese - Lucía Carrera",
+   "room": "Salón de Graos",
+   "group": "Ocupación Aulas",
+   "date": "2027-01-19",
+   "start": "10:30",
+   "end": "13:00",
+   "raw": "Salón Graos- Ensaio Tese - Lucía Carrera"
   },
   {
    "subject": "RI (GRIA)",
@@ -1572,15 +1581,6 @@
    "group": "Ocupación Aulas",
    "date": "2027-01-21",
    "start": "17:00",
-   "end": "05:00",
-   "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
-  },
-  {
-   "subject": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA",
-   "room": "Salón de Graos",
-   "group": "Ocupación Aulas",
-   "date": "2027-01-21",
-   "start": "17:00",
    "end": "20:00",
    "raw": "DEFENSA PRAZA PTU - SANDRA RIVAS SIOTA"
   },
@@ -1603,15 +1603,6 @@
    "raw": "[AEDII] Evaluación global"
   },
   {
-   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
-   "room": null,
-   "group": "Grado 4 - 1C",
-   "date": "2027-01-22",
-   "start": "00:00",
-   "end": "23:59",
-   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
-  },
-  {
    "subject": "DAGSS Evaluación continua: Defensa final del proyecto",
    "room": null,
    "group": "Grado 4 - 1C",
@@ -1619,6 +1610,15 @@
    "start": "00:00",
    "end": "23:59",
    "raw": "DAGSS Evaluación continua: Defensa final del proyecto"
+  },
+  {
+   "subject": "DAGSS Evaluación continua: Prueba de teoría 2",
+   "room": null,
+   "group": "Grado 4 - 1C",
+   "date": "2027-01-22",
+   "start": "00:00",
+   "end": "23:59",
+   "raw": "DAGSS Evaluación continua: Prueba de teoría 2"
   },
   {
    "subject": "AED II - 1Cuadrimestre",
